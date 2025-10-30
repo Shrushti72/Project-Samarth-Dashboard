@@ -1,0 +1,16 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Streamlit cache
+.streamlit/
+
+# Data files (if they are large or you don't want them tracked)
+# If your data files are small and necessary, REMOVE these lines:
+*.csv
+*.xlsx
+*.db
+
+# Logs and local artifacts
+*.log
