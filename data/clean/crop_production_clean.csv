@@ -1,0 +1,545 @@
+state,year,crop,production_tonnes
+Andhra Pradesh,2016,Rice,7452.4
+Arunachal Pradesh,2016,Rice,220.0
+Assam,2016,Rice,4727.4
+Bihar,2016,Rice,8239.3
+Chhattisgarh,2016,Rice,8048.4
+Goa,2016,Rice,113.2
+Gujarat,2016,Rice,1930.0
+Haryana,2016,Rice,4453.0
+Himachal Pradesh,2016,Rice,146.6
+Jammu & Kashmir,2016,Rice,572.2
+Jharkhand,2016,Rice,3841.8
+Karnataka,2016,Rice,2604.8
+Kerala,2016,Rice,437.1
+Madhya Pradesh,2016,Rice,4226.8
+Maharashtra,2016,Rice,3109.5
+Manipur,2016,Rice,430.4
+Meghalaya,2016,Rice,203.0
+Mizoram,2016,Rice,61.5
+Nagaland,2016,Rice,336.7
+Odisha,2016,Rice,8325.9
+Punjab,2016,Rice,11586.2
+Rajasthan,2016,Rice,452.7
+Sikkim,2016,Rice,19.7
+Tamil Nadu,2016,Rice,2369.4
+Telangana,2016,Rice,5173.4
+Tripura,2016,Rice,814.6
+Uttar Pradesh,2016,Rice,13754.0
+Uttarakhand,2016,Rice,630.0
+West Bengal,2016,Rice,15302.5
+Andaman & Nicobar Islands,2016,Rice,12.6
+Chandigarh,2016,Rice,0.0
+Dadra & Nagar Haveli,2016,Rice,31.7
+Delhi,2016,Rice,17.3
+Daman & Diu,2016,Rice,2.0
+Puducherry,2016,Rice,52.2
+All India,2016,Rice,109698.4
+Andhra Pradesh,2017,Rice,8166.2
+Arunachal Pradesh,2017,Rice,233.3
+Assam,2017,Rice,5283.7
+Bihar,2017,Rice,8093.1
+Chhattisgarh,2017,Rice,4930.8
+Goa,2017,Rice,103.0
+Gujarat,2017,Rice,1890.9
+Haryana,2017,Rice,4523.4
+Himachal Pradesh,2017,Rice,114.8
+Jammu & Kashmir,2017,Rice,513.1
+Jharkhand,2017,Rice,4078.0
+Karnataka,2017,Rice,3017.1
+Kerala,2017,Rice,521.3
+Madhya Pradesh,2017,Rice,4123.9
+Maharashtra,2017,Rice,2730.8
+Manipur,2017,Rice,607.8
+Meghalaya,2017,Rice,304.6
+Mizoram,2017,Rice,59.6
+Nagaland,2017,Rice,349.6
+Odisha,2017,Rice,6551.3
+Punjab,2017,Rice,13381.8
+Rajasthan,2017,Rice,450.9
+Sikkim,2017,Rice,17.6
+Tamil Nadu,2017,Rice,6638.9
+Telangana,2017,Rice,6262.2
+Tripura,2017,Rice,812.1
+Uttar Pradesh,2017,Rice,13274.0
+Uttarakhand,2017,Rice,646.7
+West Bengal,2017,Rice,14967.0
+Andaman & Nicobar Islands,2017,Rice,16.8
+Chandigarh,2017,Rice,0.0
+Dadra & Nagar Haveli,2017,Rice,31.7
+Delhi,2017,Rice,16.8
+Daman & Diu,2017,Rice,2.2
+Puducherry,2017,Rice,42.5
+All India,2017,Rice,112757.6
+Andhra Pradesh,2018,Rice,8246.7
+Assam,2018,Rice,5135.4
+Bihar,2018,Rice,6042.6
+Chhattisgarh,2018,Rice,6526.9
+Gujarat,2018,Rice,1889.0
+Haryana,2018,Rice,4516.1
+Himachal Pradesh,2018,Rice,114.8
+Jammu & Kashmir,2018,Rice,603.0
+Jharkhand,2018,Rice,2884.7
+Karnataka,2018,Rice,3267.6
+Kerala,2018,Rice,577.2
+Madhya Pradesh,2018,Rice,4497.1
+Maharashtra,2018,Rice,3529.0
+Odisha,2018,Rice,7310.5
+Punjab,2018,Rice,12821.6
+Rajasthan,2018,Rice,453.2
+Tamil Nadu,2018,Rice,6454.7
+Telangana,2018,Rice,6702.9
+Uttar Pradesh,2018,Rice,15535.8
+Uttarakhand,2018,Rice,602.6
+West Bengal,2018,Rice,16051.0
+Others,2018,Rice,2656.4
+All India,2018,Rice,116418.7
+Andhra Pradesh,2019,Rice,4868.7
+Assam,2019,Rice,4013.0
+Bihar,2019,Rice,6550.9
+Chhattisgarh,2019,Rice,6338.2
+Gujarat,2019,Rice,2068.7
+Haryana,2019,Rice,4281.7
+Himachal Pradesh,2019,Rice,113.4
+Jharkhand,2019,Rice,2991.1
+Karnataka,2019,Rice,2565.0
+Kerala,2019,Rice,383.3
+Madhya Pradesh,2019,Rice,4324.7
+Maharashtra,2019,Rice,3008.3
+Odisha,2019,Rice,6276.8
+Punjab,2019,Rice,12427.5
+Rajasthan,2019,Rice,475.4
+Tamil Nadu,2019,Rice,4924.8
+Telangana,2019,Rice,4405.4
+Uttar Pradesh,2019,Rice,16018.0
+Uttarakhand,2019,Rice,595.1
+West Bengal,2019,Rice,11325.9
+Others,2019,Rice,2394.2
+All India,2019,Rice,100350.0
+Andhra Pradesh,2016,Wheat,0.0
+Arunachal Pradesh,2016,Wheat,7.7
+Assam,2016,Wheat,23.5
+Bihar,2016,Wheat,5110.8
+Chhattisgarh,2016,Wheat,159.5
+Gujarat,2016,Wheat,2737.0
+Haryana,2016,Wheat,11546.8
+Himachal Pradesh,2016,Wheat,704.2
+Jammu & Kashmir,2016,Wheat,475.5
+Jharkhand,2016,Wheat,425.2
+Karnataka,2016,Wheat,171.0
+Madhya Pradesh,2016,Wheat,17939.3
+Maharashtra,2016,Wheat,1875.1
+Manipur,2016,Wheat,5.6
+Meghalaya,2016,Wheat,0.9
+Nagaland,2016,Wheat,6.2
+Odisha,2016,Wheat,0.1
+Punjab,2016,Wheat,16440.5
+Rajasthan,2016,Wheat,8985.3
+Sikkim,2016,Wheat,0.3
+Tamil Nadu,2016,Wheat,0.0
+Telangana,2016,Wheat,7.0
+Tripura,2016,Wheat,0.5
+Uttar Pradesh,2016,Wheat,30056.0
+Uttarakhand,2016,Wheat,882.0
+West Bengal,2016,Wheat,862.7
+Chandigarh,2016,Wheat,0.3
+Dadra & Nagar Haveli,2016,Wheat,0.1
+Delhi,2016,Wheat,87.2
+All India,2016,Wheat,98510.2
+Andhra Pradesh,2017,Wheat,0.0
+Arunachal Pradesh,2017,Wheat,7.7
+Assam,2017,Wheat,24.7
+Bihar,2017,Wheat,6104.3
+Chhattisgarh,2017,Wheat,130.7
+Gujarat,2017,Wheat,3069.0
+Haryana,2017,Wheat,10765.3
+Himachal Pradesh,2017,Wheat,565.7
+Jammu & Kashmir,2017,Wheat,487.4
+Jharkhand,2017,Wheat,468.7
+Karnataka,2017,Wheat,230.2
+Madhya Pradesh,2017,Wheat,15910.8
+Maharashtra,2017,Wheat,1696.8
+Manipur,2017,Wheat,5.6
+Meghalaya,2017,Wheat,0.9
+Nagaland,2017,Wheat,6.3
+Odisha,2017,Wheat,0.2
+Punjab,2017,Wheat,17830.4
+Rajasthan,2017,Wheat,9368.5
+Sikkim,2017,Wheat,0.2
+Tamil Nadu,2017,Wheat,0.0
+Telangana,2017,Wheat,5.6
+Tripura,2017,Wheat,0.4
+Uttar Pradesh,2017,Wheat,31879.1
+Uttarakhand,2017,Wheat,915.4
+West Bengal,2017,Wheat,312.0
+Chandigarh,2017,Wheat,0.3
+Dadra & Nagar Haveli,2017,Wheat,0.1
+Delhi,2017,Wheat,83.4
+All India,2017,Wheat,99869.5
+Assam,2018,Wheat,27.8
+Bihar,2018,Wheat,6153.6
+Chhattisgarh,2018,Wheat,142.3
+Gujarat,2018,Wheat,2399.5
+Haryana,2018,Wheat,12574.0
+Himachal Pradesh,2018,Wheat,565.7
+Jammu & Kashmir,2018,Wheat,491.3
+Jharkhand,2018,Wheat,300.0
+Karnataka,2018,Wheat,185.3
+Madhya Pradesh,2018,Wheat,15467.0
+Maharashtra,2018,Wheat,948.5
+Odisha,2018,Wheat,0.3
+Punjab,2018,Wheat,18244.2
+Rajasthan,2018,Wheat,10493.3
+Telangana,2018,Wheat,8.0
+Uttar Pradesh,2018,Wheat,32745.6
+Uttarakhand,2018,Wheat,941.8
+West Bengal,2018,Wheat,386.0
+Others,2018,Wheat,115.9
+All India,2018,Wheat,102189.9
+Andhra Pradesh,2016,Coarse Cereals,1982.0
+Arunachal Pradesh,2016,Coarse Cereals,102.5
+Assam,2016,Coarse Cereals,94.1
+Bihar,2016,Coarse Cereals,2719.1
+Chhattisgarh,2016,Coarse Cereals,357.5
+Goa,2016,Coarse Cereals,0.0
+Gujarat,2016,Coarse Cereals,1937.0
+Haryana,2016,Coarse Cereals,1087.0
+Himachal Pradesh,2016,Coarse Cereals,826.4
+Jammu & Kashmir,2016,Coarse Cereals,561.0
+Jharkhand,2016,Coarse Cereals,590.8
+Karnataka,2016,Coarse Cereals,5281.0
+Kerala,2016,Coarse Cereals,0.2
+Madhya Pradesh,2016,Coarse Cereals,4766.9
+Maharashtra,2016,Coarse Cereals,6579.0
+Manipur,2016,Coarse Cereals,58.8
+Meghalaya,2016,Coarse Cereals,44.4
+Mizoram,2016,Coarse Cereals,8.9
+Nagaland,2016,Coarse Cereals,149.5
+Odisha,2016,Coarse Cereals,256.2
+Punjab,2016,Coarse Cereals,477.2
+Rajasthan,2016,Coarse Cereals,6734.5
+Sikkim,2016,Coarse Cereals,75.9
+Tamil Nadu,2016,Coarse Cereals,1345.2
+Telangana,2016,Coarse Cereals,2768.2
+Tripura,2016,Coarse Cereals,21.3
+Uttar Pradesh,2016,Coarse Cereals,3909.0
+Uttarakhand,2016,Coarse Cereals,308.0
+West Bengal,2016,Coarse Cereals,721.6
+Andaman & Nicobar Islands,2016,Coarse Cereals,0.2
+Dadra & Nagar Haveli,2016,Coarse Cereals,1.5
+Delhi,2016,Coarse Cereals,6.7
+Daman & Diu,2016,Coarse Cereals,0.5
+Puducherry,2016,Coarse Cereals,0.1
+All India,2016,Coarse Cereals,43772.1
+Andhra Pradesh,2017,Coarse Cereals,2776.1
+Arunachal Pradesh,2017,Coarse Cereals,104.5
+Assam,2017,Coarse Cereals,101.8
+Bihar,2017,Coarse Cereals,2385.2
+Chhattisgarh,2017,Coarse Cereals,347.2
+Goa,2017,Coarse Cereals,0.0
+Gujarat,2017,Coarse Cereals,1782.2
+Haryana,2017,Coarse Cereals,833.8
+Himachal Pradesh,2017,Coarse Cereals,750.3
+Jammu & Kashmir,2017,Coarse Cereals,559.9
+Jharkhand,2017,Coarse Cereals,617.9
+Karnataka,2017,Coarse Cereals,6592.6
+Kerala,2017,Coarse Cereals,0.4
+Madhya Pradesh,2017,Coarse Cereals,5304.1
+Maharashtra,2017,Coarse Cereals,5471.3
+Manipur,2017,Coarse Cereals,63.1
+Meghalaya,2017,Coarse Cereals,44.4
+Mizoram,2017,Coarse Cereals,9.5
+Nagaland,2017,Coarse Cereals,150.3
+Odisha,2017,Coarse Cereals,170.2
+Punjab,2017,Coarse Cereals,453.2
+Rajasthan,2017,Coarse Cereals,6732.2
+Sikkim,2017,Coarse Cereals,71.0
+Tamil Nadu,2017,Coarse Cereals,3518.4
+Telangana,2017,Coarse Cereals,2639.3
+Tripura,2017,Coarse Cereals,23.6
+Uttar Pradesh,2017,Coarse Cereals,4016.8
+Uttarakhand,2017,Coarse Cereals,286.9
+West Bengal,2017,Coarse Cereals,1154.7
+Andaman & Nicobar Islands,2017,Coarse Cereals,0.0
+Dadra & Nagar Haveli,2017,Coarse Cereals,1.5
+Delhi,2017,Coarse Cereals,6.6
+Daman & Diu,2017,Coarse Cereals,0.6
+Puducherry,2017,Coarse Cereals,0.4
+All India,2017,Coarse Cereals,46970.2
+Andhra Pradesh,2018,Coarse Cereals,1989.7
+Assam,2018,Coarse Cereals,94.9
+Bihar,2018,Coarse Cereals,3058.7
+Chhattisgarh,2018,Coarse Cereals,331.5
+Gujarat,2018,Coarse Cereals,1741.7
+Haryana,2018,Coarse Cereals,972.8
+Himachal Pradesh,2018,Coarse Cereals,750.2
+Jammu & Kashmir,2018,Coarse Cereals,525.8
+Jharkhand,2018,Coarse Cereals,503.6
+Karnataka,2018,Coarse Cereals,5537.6
+Kerala,2018,Coarse Cereals,0.6
+Madhya Pradesh,2018,Coarse Cereals,5020.9
+Maharashtra,2018,Coarse Cereals,3222.3
+Odisha,2018,Coarse Cereals,172.0
+Punjab,2018,Coarse Cereals,423.5
+Rajasthan,2018,Coarse Cereals,7059.7
+Tamil Nadu,2018,Coarse Cereals,3380.6
+Telangana,2018,Coarse Cereals,2100.7
+Uttar Pradesh,2018,Coarse Cereals,3954.8
+Uttarakhand,2018,Coarse Cereals,252.9
+West Bengal,2018,Coarse Cereals,1385.6
+Others,2018,Coarse Cereals,465.6
+All India,2018,Coarse Cereals,42945.5
+Andhra Pradesh,2019,Coarse Cereals,475.6
+Assam,2019,Coarse Cereals,99.9
+Bihar,2019,Coarse Cereals,565.3
+Chhattisgarh,2019,Coarse Cereals,327.3
+Gujarat,2019,Coarse Cereals,853.5
+Haryana,2019,Coarse Cereals,982.3
+Himachal Pradesh,2019,Coarse Cereals,708.6
+Jharkhand,2019,Coarse Cereals,501.5
+Karnataka,2019,Coarse Cereals,5171.5
+Kerala,2019,Coarse Cereals,0.2
+Madhya Pradesh,2019,Coarse Cereals,5235.9
+Maharashtra,2019,Coarse Cereals,2561.9
+Odisha,2019,Coarse Cereals,159.4
+Punjab,2019,Coarse Cereals,592.3
+Rajasthan,2019,Coarse Cereals,6086.0
+Tamil Nadu,2019,Coarse Cereals,1510.2
+Telangana,2019,Coarse Cereals,1333.4
+Uttar Pradesh,2019,Coarse Cereals,3506.3
+Uttarakhand,2019,Coarse Cereals,286.1
+West Bengal,2019,Coarse Cereals,152.6
+Others,2019,Coarse Cereals,886.9
+All India,2019,Coarse Cereals,31996.8
+Andhra Pradesh,2016,Pulses,931.0
+Arunachal Pradesh,2016,Pulses,13.1
+Assam,2016,Pulses,107.5
+Bihar,2016,Pulses,461.7
+Chhattisgarh,2016,Pulses,758.7
+Goa,2016,Pulses,5.9
+Gujarat,2016,Pulses,818.0
+Haryana,2016,Pulses,75.9
+Himachal Pradesh,2016,Pulses,63.3
+Jammu & Kashmir,2016,Pulses,10.3
+Jharkhand,2016,Pulses,806.5
+Karnataka,2016,Pulses,1737.9
+Kerala,2016,Pulses,1.7
+Madhya Pradesh,2016,Pulses,6291.3
+Maharashtra,2016,Pulses,3768.1
+Manipur,2016,Pulses,30.3
+Meghalaya,2016,Pulses,11.8
+Mizoram,2016,Pulses,4.8
+Nagaland,2016,Pulses,44.5
+Odisha,2016,Pulses,479.1
+Punjab,2016,Pulses,33.0
+Rajasthan,2016,Pulses,3181.2
+Sikkim,2016,Pulses,5.5
+Tamil Nadu,2016,Pulses,427.1
+Telangana,2016,Pulses,536.0
+Tripura,2016,Pulses,23.2
+Uttar Pradesh,2016,Pulses,2184.4
+Uttarakhand,2016,Pulses,53.0
+West Bengal,2016,Pulses,259.5
+Andaman & Nicobar Islands,2016,Pulses,0.5
+Dadra & Nagar Haveli,2016,Pulses,5.7
+Delhi,2016,Pulses,0.1
+Daman & Diu,2016,Pulses,0.0
+Puducherry,2016,Pulses,0.6
+All India,2016,Pulses,23130.9
+Andhra Pradesh,2017,Pulses,1217.4
+Arunachal Pradesh,2017,Pulses,13.5
+Assam,2017,Pulses,115.8
+Bihar,2017,Pulses,454.2
+Chhattisgarh,2017,Pulses,550.0
+Goa,2017,Pulses,4.8
+Gujarat,2017,Pulses,922.6
+Haryana,2017,Pulses,69.4
+Himachal Pradesh,2017,Pulses,57.5
+Jammu & Kashmir,2017,Pulses,10.6
+Jharkhand,2017,Pulses,836.7
+Karnataka,2017,Pulses,1951.2
+Kerala,2017,Pulses,2.0
+Madhya Pradesh,2017,Pulses,8111.6
+Maharashtra,2017,Pulses,3347.8
+Manipur,2017,Pulses,30.0
+Meghalaya,2017,Pulses,11.9
+Mizoram,2017,Pulses,5.1
+Nagaland,2017,Pulses,46.1
+Odisha,2017,Pulses,429.6
+Punjab,2017,Pulses,26.5
+Rajasthan,2017,Pulses,3405.4
+Sikkim,2017,Pulses,5.1
+Tamil Nadu,2017,Pulses,556.3
+Telangana,2017,Pulses,514.0
+Tripura,2017,Pulses,19.3
+Uttar Pradesh,2017,Pulses,2200.0
+Uttarakhand,2017,Pulses,54.2
+West Bengal,2017,Pulses,443.8
+Andaman & Nicobar Islands,2017,Pulses,0.2
+Dadra & Nagar Haveli,2017,Pulses,2.5
+Delhi,2017,Pulses,0.0
+Daman & Diu,2017,Pulses,0.0
+Puducherry,2017,Pulses,1.2
+All India,2017,Pulses,25416.2
+Andhra Pradesh,2018,Pulses,751.7
+Assam,2018,Pulses,118.9
+Bihar,2018,Pulses,437.8
+Chhattisgarh,2018,Pulses,536.7
+Gujarat,2018,Pulses,664.1
+Haryana,2018,Pulses,73.3
+Himachal Pradesh,2018,Pulses,57.4
+Jammu & Kashmir,2018,Pulses,13.2
+Jharkhand,2018,Pulses,733.2
+Karnataka,2018,Pulses,1858.1
+Kerala,2018,Pulses,2.3
+Madhya Pradesh,2018,Pulses,7811.4
+Maharashtra,2018,Pulses,2160.7
+Odisha,2018,Pulses,427.4
+Punjab,2018,Pulses,26.3
+Rajasthan,2018,Pulses,3675.2
+Tamil Nadu,2018,Pulses,567.3
+Telangana,2018,Pulses,421.7
+Uttar Pradesh,2018,Pulses,2397.0
+Uttarakhand,2018,Pulses,53.6
+West Bengal,2018,Pulses,477.0
+Others,2018,Pulses,133.1
+All India,2018,Pulses,23397.5
+Andhra Pradesh,2019,Pulses,137.7
+Assam,2019,Pulses,44.6
+Bihar,2019,Pulses,57.1
+Chhattisgarh,2019,Pulses,73.4
+Gujarat,2019,Pulses,399.3
+Haryana,2019,Pulses,17.8
+Himachal Pradesh,2019,Pulses,11.6
+Jharkhand,2019,Pulses,366.9
+Karnataka,2019,Pulses,883.8
+Kerala,2019,Pulses,0.1
+Madhya Pradesh,2019,Pulses,1982.5
+Maharashtra,2019,Pulses,1172.4
+Odisha,2019,Pulses,261.3
+Punjab,2019,Pulses,10.4
+Rajasthan,2019,Pulses,1655.3
+Tamil Nadu,2019,Pulses,121.1
+Telangana,2019,Pulses,251.6
+Uttar Pradesh,2019,Pulses,620.7
+Uttarakhand,2019,Pulses,39.0
+West Bengal,2019,Pulses,53.1
+Others,2019,Pulses,67.8
+All India,2019,Pulses,8227.6
+Andhra Pradesh,2016,Total Foodgrains,10365.4
+Arunachal Pradesh,2016,Total Foodgrains,343.3
+Assam,2016,Total Foodgrains,4952.5
+Bihar,2016,Total Foodgrains,16530.8
+Chhattisgarh,2016,Total Foodgrains,9324.1
+Goa,2016,Total Foodgrains,119.1
+Gujarat,2016,Total Foodgrains,7422.0
+Haryana,2016,Total Foodgrains,17162.7
+Himachal Pradesh,2016,Total Foodgrains,1740.6
+Jammu & Kashmir,2016,Total Foodgrains,1618.9
+Jharkhand,2016,Total Foodgrains,5664.4
+Karnataka,2016,Total Foodgrains,9794.7
+Kerala,2016,Total Foodgrains,439.0
+Madhya Pradesh,2016,Total Foodgrains,33224.4
+Maharashtra,2016,Total Foodgrains,15331.6
+Manipur,2016,Total Foodgrains,525.1
+Meghalaya,2016,Total Foodgrains,260.1
+Mizoram,2016,Total Foodgrains,75.2
+Nagaland,2016,Total Foodgrains,536.9
+Odisha,2016,Total Foodgrains,9061.3
+Punjab,2016,Total Foodgrains,28536.9
+Rajasthan,2016,Total Foodgrains,19353.6
+Sikkim,2016,Total Foodgrains,101.3
+Tamil Nadu,2016,Total Foodgrains,4141.6
+Telangana,2016,Total Foodgrains,8484.6
+Tripura,2016,Total Foodgrains,859.6
+Uttar Pradesh,2016,Total Foodgrains,49903.4
+Uttarakhand,2016,Total Foodgrains,1873.0
+West Bengal,2016,Total Foodgrains,17146.3
+Andaman & Nicobar Islands,2016,Total Foodgrains,13.3
+Chandigarh,2016,Total Foodgrains,0.3
+Dadra & Nagar Haveli,2016,Total Foodgrains,38.9
+Delhi,2016,Total Foodgrains,111.2
+Daman & Diu,2016,Total Foodgrains,2.5
+Puducherry,2016,Total Foodgrains,52.8
+All India,2016,Total Foodgrains,275111.7
+Andhra Pradesh,2017,Total Foodgrains,12159.8
+Arunachal Pradesh,2017,Total Foodgrains,359.1
+Assam,2017,Total Foodgrains,5525.9
+Bihar,2017,Total Foodgrains,17036.9
+Chhattisgarh,2017,Total Foodgrains,5958.7
+Goa,2017,Total Foodgrains,107.8
+Gujarat,2017,Total Foodgrains,7664.7
+Haryana,2017,Total Foodgrains,16191.8
+Himachal Pradesh,2017,Total Foodgrains,1488.3
+Jammu & Kashmir,2017,Total Foodgrains,1571.1
+Jharkhand,2017,Total Foodgrains,6001.3
+Karnataka,2017,Total Foodgrains,11791.2
+Kerala,2017,Total Foodgrains,523.8
+Madhya Pradesh,2017,Total Foodgrains,33450.4
+Maharashtra,2017,Total Foodgrains,13246.7
+Manipur,2017,Total Foodgrains,706.5
+Meghalaya,2017,Total Foodgrains,361.8
+Mizoram,2017,Total Foodgrains,74.2
+Nagaland,2017,Total Foodgrains,552.3
+Odisha,2017,Total Foodgrains,7151.3
+Punjab,2017,Total Foodgrains,31691.9
+Rajasthan,2017,Total Foodgrains,19957.0
+Sikkim,2017,Total Foodgrains,93.9
+Tamil Nadu,2017,Total Foodgrains,10713.6
+Telangana,2017,Total Foodgrains,9421.1
+Tripura,2017,Total Foodgrains,855.3
+Uttar Pradesh,2017,Total Foodgrains,51369.9
+Uttarakhand,2017,Total Foodgrains,1903.2
+West Bengal,2017,Total Foodgrains,16877.5
+Andaman & Nicobar Islands,2017,Total Foodgrains,17.0
+Chandigarh,2017,Total Foodgrains,0.3
+Dadra & Nagar Haveli,2017,Total Foodgrains,35.7
+Delhi,2017,Total Foodgrains,106.9
+Daman & Diu,2017,Total Foodgrains,2.8
+Puducherry,2017,Total Foodgrains,44.1
+All India,2017,Total Foodgrains,285013.5
+Andhra Pradesh,2018,Total Foodgrains,10988.0
+Assam,2018,Total Foodgrains,5377.0
+Bihar,2018,Total Foodgrains,15692.7
+Chhattisgarh,2018,Total Foodgrains,7537.4
+Gujarat,2018,Total Foodgrains,6694.2
+Haryana,2018,Total Foodgrains,18136.2
+Himachal Pradesh,2018,Total Foodgrains,1488.0
+Jammu & Kashmir,2018,Total Foodgrains,1633.3
+Jharkhand,2018,Total Foodgrains,4421.6
+Karnataka,2018,Total Foodgrains,10848.6
+Kerala,2018,Total Foodgrains,580.1
+Madhya Pradesh,2018,Total Foodgrains,32796.4
+Maharashtra,2018,Total Foodgrains,9860.6
+Odisha,2018,Total Foodgrains,7910.2
+Punjab,2018,Total Foodgrains,31515.6
+Rajasthan,2018,Total Foodgrains,21681.5
+Tamil Nadu,2018,Total Foodgrains,10402.6
+Telangana,2018,Total Foodgrains,9233.3
+Uttar Pradesh,2018,Total Foodgrains,54633.2
+Uttarakhand,2018,Total Foodgrains,1850.9
+West Bengal,2018,Total Foodgrains,18299.5
+Others,2018,Total Foodgrains,3371.0
+All India,2018,Total Foodgrains,284951.7
+Andhra Pradesh,2019,Total Foodgrains,5482.0
+Assam,2019,Total Foodgrains,4157.5
+Bihar,2019,Total Foodgrains,7173.3
+Chhattisgarh,2019,Total Foodgrains,6738.9
+Gujarat,2019,Total Foodgrains,3321.5
+Haryana,2019,Total Foodgrains,5281.8
+Himachal Pradesh,2019,Total Foodgrains,833.6
+Jharkhand,2019,Total Foodgrains,3859.5
+Karnataka,2019,Total Foodgrains,8620.3
+Kerala,2019,Total Foodgrains,383.6
+Madhya Pradesh,2019,Total Foodgrains,11543.1
+Maharashtra,2019,Total Foodgrains,6742.6
+Odisha,2019,Total Foodgrains,6697.5
+Punjab,2019,Total Foodgrains,13030.2
+Rajasthan,2019,Total Foodgrains,8216.7
+Tamil Nadu,2019,Total Foodgrains,6556.0
+Telangana,2019,Total Foodgrains,5990.4
+Uttar Pradesh,2019,Total Foodgrains,20145.0
+Uttarakhand,2019,Total Foodgrains,920.2
+West Bengal,2019,Total Foodgrains,11531.6
+Others,2019,Total Foodgrains,3349.0
+All India,2019,Total Foodgrains,140574.4
